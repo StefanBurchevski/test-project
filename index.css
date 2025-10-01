@@ -56,3 +56,84 @@
     .visually-hidden { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
     .focus-reveal:focus { position:static; left:auto; background:#FFF7CC; padding:.4rem .6rem; border-radius:6px; outline:2px solid #FFD445; }
     a:focus-visible, button:focus-visible { outline:3px solid #CDE3FF; outline-offset:2px; }
+
+    nav{
+      position: relative;
+      background-image: linear-gradient(180deg, rgb(45, 252, 231), rgb(108, 106, 255));
+      border-radius: 50px;
+      left: 550px;
+    }
+
+    nav a{
+      position: relative;
+      color: white;
+      font-weight: 100;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      top: -3px;
+    }
+
+    nav a:hover{
+      color: white;
+      text-decoration: none;
+    }
+
+    #mainpage{
+      font-size:25px;
+      top: -2px;
+    }
+
+    /* -----------------------MAIN SEKCIJA----------------------- */
+    
+    h1{
+      position: relative;
+      top: 10px;
+      background-color: rgb(71, 186, 248);
+      border: 20px solid rgb(71, 186, 248);
+      border-radius: 20px;
+    }
+
+    .vnd{
+      position: relative;
+      top: 30px;
+      left: 433px;
+      width: 600px;
+      height: 500px;
+    }
+
+    .vnd img{
+      border-bottom: 120px solid rgb(71, 186, 248);
+      border-radius: 50px;
+    }
+
+    .vnd p{
+      position: relative;
+      color: white;
+      padding: 20px;
+      top: -130px;
+      left: 10px;
+      font-size: 25px;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    .vnd a{
+      background-color: white;
+      border: 15px solid white;
+      border-radius: 20px;
+      position: relative;
+      bottom: 195px;
+      left: 240px;
+      text-decoration: none;
+      color: rgb(71, 186, 248);
+      font-weight: 700;
+    }
+
+    /* ------------------------ASIDE------------------------ */
+
+    .aside-border{
+      position: relative;
+      border: 5px solid rgb(71, 186, 248);
+      border-radius: 30px;
+      width: 300px;
+      height: 450px;
+      top: -480px;
+    }
